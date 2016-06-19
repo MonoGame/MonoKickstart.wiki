@@ -1,4 +1,3 @@
-(From README)
 We have provided a precompiled MonoKickstart application for you to use in your
 programs. Included are `kick` binaries and `libmono` binaries for macOS and Linux
 (both `x86` and `x86_64`, macOS uses universal binaries). We have also provided the
